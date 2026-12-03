@@ -1,0 +1,341 @@
+{
+  "threads": [
+    {
+      "id": "kryptonmc-official-launch-and-roadmap",
+      "title": "Official Krypton Network Launch & Season 1 Roadmap",
+      "category": "Announcements",
+      "author": "ZXP_GAMING",
+      "authorUsername": "zxp_gaming",
+      "authorAvatarUrl": null,
+      "rank": "Owner",
+      "tags": [
+        "official",
+        "roadmap",
+        "launch"
+      ],
+      "official": true,
+      "pinned": true,
+      "content": "Welcome to the official **Krypton Network** community hub!\n\nWhen we started building `play.kryptonmc.fun`, the mission was simple: create a responsive, zero pay-to-win Minecraft network supporting **Java 1.8 – Latest (1.21+)** where our 70K+ YouTube and Discord community can play together every day without lag or unfair rank walls.\n\n### Core Realms Live Right Now\n- **Survival SMP** — Protected land claiming, player shops & auctions, balanced jobs, and seasonal crates.\n- **Lifesteal SMP** — High-stakes survival where every kill steals a heart, featuring revive beacons, clan alliances, and seasonal wars.\n- **BedWars** — Fast tactical 1v1, 2v2, 3v3, and 4v4 rush arenas with clean flag HUD scoreboards and sharp knockback.\n- **SkyWars** — Rapid sky-island combat, tiered mid-island chests, and instant rematch queues.\n\n### 5 Upcoming Realms In Development\nWe are actively building **Duels** (Sword, Axe, UHC, Bridge, BedFight), **Creative Plots**, **SkyBlock**, **Parkour & Events**, and dedicated **PvP** arenas. Cast your vote on the Home page to help decide which realm unlocks first, or share your ideas in `Upcoming Modes & Ideas`.\n\nThanks for being part of Krypton from day one — see you in-game!",
+      "createdAt": "2026-12-02T14:41:17.232Z",
+      "updatedAt": "2026-12-03T06:41:17.232Z",
+      "views": 688,
+      "upvotes": 92,
+      "replies": [
+        {
+          "id": "rep-101",
+          "author": "Notch",
+          "rank": "Developer",
+          "content": "Full ViaVersion routing from Java 1.8.9 through 1.21+ is running smoothly, and Duels + PvP arena snapshots are in staging now!",
+          "createdAt": "2026-12-02T18:41:17.232Z",
+          "upvotes": 26
+        },
+        {
+          "id": "rep-102",
+          "author": "Philza",
+          "rank": "KRYPTON",
+          "content": "Survival land claiming and player warps are super clean, and being able to hop into BedWars from 1.8.9 or 1.21 is awesome.",
+          "createdAt": "2026-12-03T01:41:17.232Z",
+          "upvotes": 14
+        },
+        {
+          "id": "rep-103",
+          "author": "Mumbo",
+          "rank": "Helper",
+          "content": "If anyone needs help connecting or finding teammates, join our Discord (`discord.gg/aX3AkWYdWs`) — our team is online around the clock.",
+          "createdAt": "2026-12-03T06:41:17.232Z",
+          "upvotes": 11
+        }
+      ]
+    },
+    {
+      "id": "bedwars-1v1-4v4-balance-feedback",
+      "title": "BedWars (1v1 – 4v4) Shop Pricing & Rush Map Feedback",
+      "category": "BedWars",
+      "author": "Notch",
+      "rank": "Developer",
+      "tags": [
+        "bedwars",
+        "balance",
+        "maps"
+      ],
+      "official": true,
+      "pinned": true,
+      "content": "We are gathering community feedback on our BedWars **1v1, 2v2, 3v3, and 4v4** queues ahead of our upcoming map rotation patch.\n\n### Topics We Would Love Feedback On\n- Iron & gold generator pacing on fast 1v1 and 2v2 rush maps.\n- Fireball cooldowns and knockback consistency across 1.8 and modern clients.\n- Quick-buy defaults and tool upgrade tiers.\n\nReply below with your Minecraft IGN, favorite format, and any adjustments you want tested.",
+      "createdAt": "2026-12-02T02:41:17.232Z",
+      "updatedAt": "2026-12-03T03:41:17.232Z",
+      "views": 438,
+      "upvotes": 57,
+      "replies": [
+        {
+          "id": "rep-201",
+          "author": "Technoblade",
+          "rank": "GOD",
+          "content": "1v1 generator speeds feel right on target. Bumping fireball cost slightly to 45 iron in 4v4 would keep endgame bridge fights cleaner.",
+          "createdAt": "2026-12-02T21:41:17.232Z",
+          "upvotes": 19
+        },
+        {
+          "id": "rep-202",
+          "author": "Dream",
+          "rank": "MVP",
+          "content": "Love the clean flag scoreboard HUD. Excited for BedFight and FFA PvP!",
+          "createdAt": "2026-12-03T03:41:17.232Z",
+          "upvotes": 15
+        }
+      ]
+    },
+    {
+      "id": "lifesteal-rules-and-season-info",
+      "title": "Lifesteal SMP — Official Season Rules, Combat Tag & Heart Cap",
+      "category": "Lifesteal",
+      "author": "Technoblade",
+      "rank": "Moderator",
+      "tags": [
+        "lifesteal",
+        "rules",
+        "clans"
+      ],
+      "official": true,
+      "content": "Before heading into Lifesteal raids, please review our Season 1 fair-play rules:\n\n- **Maximum Heart Cap:** 20 Hearts per player (extra hearts can be withdrawn as physical items).\n- **Combat Tag:** 20 seconds upon hit. Logging out during combat results in immediate elimination and heart drop.\n- **Strictly Prohibited:** Unfair client modifications, X-Ray, macros, duping, and real-money trading.\n- **Clan Size:** Up to 6 members per clan for KOTH captures and raid wars.\n\nNeed to report a rule-breaker? Record a short clip and open a Player Report ticket on the Support page.",
+      "createdAt": "2026-12-01T12:41:17.232Z",
+      "updatedAt": "2026-12-02T23:41:17.232Z",
+      "views": 402,
+      "upvotes": 45,
+      "replies": [
+        {
+          "id": "rep-301",
+          "author": "ClownPierce",
+          "rank": "SUPREME",
+          "content": "20-heart cap with craftable revive beacons keeps clan fights intense without locking out new solo players.",
+          "createdAt": "2026-12-02T23:41:17.232Z",
+          "upvotes": 18
+        }
+      ]
+    },
+    {
+      "id": "survival-player-shops-directory",
+      "title": "Survival SMP — Share Your Player Warps, Shops & Towns",
+      "category": "Survival",
+      "author": "Mumbo",
+      "rank": "Helper",
+      "tags": [
+        "survival",
+        "shops",
+        "economy"
+      ],
+      "content": "Built a chest shop mall, public farm, or community town on Krypton Survival? Post your `/pwarp` name and featured items below so players can visit and trade!",
+      "createdAt": "2026-12-01T06:41:17.232Z",
+      "updatedAt": "2026-12-03T00:41:17.232Z",
+      "views": 315,
+      "upvotes": 38,
+      "replies": [
+        {
+          "id": "rep-501",
+          "author": "Grian",
+          "rank": "Builder",
+          "content": "Visit `/pwarp BargeEmporium` for stocked shulker shells, slime blocks, rockets, and Mending books!",
+          "createdAt": "2026-12-03T00:41:17.232Z",
+          "upvotes": 12
+        }
+      ]
+    },
+    {
+      "id": "upcoming-duels-pvp-and-creative-poll",
+      "title": "Upcoming Realms Discussion: Duels, PvP Arenas & Creative Plots",
+      "category": "Upcoming Modes & Ideas",
+      "author": "Grian",
+      "rank": "Designer",
+      "tags": [
+        "duels",
+        "pvp",
+        "creative",
+        "skyblock"
+      ],
+      "content": "Our build and engineering teams are actively working on **Duels**, **Creative**, **SkyBlock**, **Parkour & Events**, and **PvP**.\n\nFor **Duels** and **PvP**, which kits and FFA arena layouts will your squad play most? And for **Creative**, let us know which plot sizes matter most for monthly build contests!",
+      "createdAt": "2026-11-30T22:41:17.232Z",
+      "updatedAt": "2026-12-03T02:41:17.232Z",
+      "views": 334,
+      "upvotes": 67,
+      "replies": [
+        {
+          "id": "rep-401",
+          "author": "Philza",
+          "rank": "KRYPTON",
+          "content": "151x151 mergeable Creative plots with async WorldEdit brushes would be incredible for build contests.",
+          "createdAt": "2026-12-02T16:41:17.232Z",
+          "upvotes": 24
+        },
+        {
+          "id": "rep-402",
+          "author": "Bitzel",
+          "rank": "MVP",
+          "content": "Bridge + BedFight 2v2 queues plus an instant-respawn FFA PvP warmup arena get my vote!",
+          "createdAt": "2026-12-03T02:41:17.232Z",
+          "upvotes": 20
+        }
+      ]
+    },
+    {
+      "id": "skywars-mid-loot-and-kits-discussion",
+      "title": "SkyWars Solo & Doubles — Mid-Island Chest Rotation Feedback",
+      "category": "SkyWars",
+      "author": "Fruitberries",
+      "rank": "KRYPTON",
+      "tags": [
+        "skywars",
+        "islands",
+        "loot"
+      ],
+      "content": "Played 40+ rounds of SkyWars Solo and Doubles today. Instant rematch queueing makes games super brisk, and pearl drops at mid reward aggressive bridging over island camping.",
+      "createdAt": "2026-11-30T08:41:17.232Z",
+      "updatedAt": "2026-12-02T10:41:17.232Z",
+      "views": 219,
+      "upvotes": 36,
+      "replies": []
+    }
+  ],
+  "tickets": [
+    {
+      "id": "#KRYP-1042",
+      "subject": "SUPREME rank prefix synced in lobby but missing in Survival",
+      "category": "Store & Purchases",
+      "ign": "Bitzel",
+      "discord": "bitzel_mc",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-12-03T02:41:17.232Z",
+      "updatedAt": "2026-12-03T06:41:17.232Z",
+      "messages": [
+        {
+          "id": "tmsg-101",
+          "sender": "Bitzel",
+          "role": "User",
+          "content": "Hi team, I purchased SUPREME on store.kryptonsmp.fun about 15 minutes ago. My gold prefix shows in the Main Lobby and BedWars, but Survival still shows my previous tag.",
+          "createdAt": "2026-12-03T02:41:17.232Z"
+        },
+        {
+          "id": "tmsg-102",
+          "sender": "Technoblade",
+          "role": "Staff",
+          "rank": "Moderator",
+          "content": "Hey Bitzel! Thanks for supporting Krypton Network. We triggered a fresh LuckPerms sync on the Survival node — please relog once and let us know if `[SUPREME]` displays properly now.",
+          "createdAt": "2026-12-03T06:41:17.232Z"
+        }
+      ]
+    },
+    {
+      "id": "#KRYP-1038",
+      "subject": "Media rank inquiry & Lifesteal collaboration series",
+      "category": "Creator / Partner",
+      "ign": "ClownPierce",
+      "discord": "clownpierce.yt",
+      "priority": "Normal",
+      "status": "Open",
+      "createdAt": "2026-12-02T17:41:17.232Z",
+      "updatedAt": "2026-12-02T17:41:17.232Z",
+      "messages": [
+        {
+          "id": "tmsg-103",
+          "sender": "ClownPierce",
+          "role": "User",
+          "content": "Hello! Planning a Lifesteal Season 1 video series on play.kryptonmc.fun and wanted to coordinate with your Media Manager.",
+          "createdAt": "2026-12-02T17:41:17.232Z"
+        }
+      ]
+    },
+    {
+      "id": "#KRYP-1031",
+      "subject": "How do I claim an expired auction item in Survival?",
+      "category": "General Help",
+      "ign": "Philza",
+      "discord": "philza_mc",
+      "priority": "Low",
+      "status": "Resolved",
+      "createdAt": "2026-12-01T18:41:17.232Z",
+      "updatedAt": "2026-12-02T02:41:17.232Z",
+      "messages": [
+        {
+          "id": "tmsg-104",
+          "sender": "Philza",
+          "role": "User",
+          "content": "My enchanted pickaxe listing expired on the Survival auction house while I was offline. Where can I reclaim it?",
+          "createdAt": "2026-12-01T18:41:17.232Z"
+        },
+        {
+          "id": "tmsg-105",
+          "sender": "Mumbo",
+          "role": "Staff",
+          "rank": "Helper",
+          "content": "Run `/ah expired` in Survival to open your collection vault and click the item to return it directly to your inventory!",
+          "createdAt": "2026-12-01T23:41:17.232Z"
+        },
+        {
+          "id": "tmsg-106",
+          "sender": "Philza",
+          "role": "User",
+          "content": "Got it back right away — thank you!",
+          "createdAt": "2026-12-02T02:41:17.232Z"
+        }
+      ]
+    }
+  ],
+  "applications": [],
+  "users": [
+    {
+      "id": "usr-owner-1796292026832",
+      "username": "zxp_gaming",
+      "displayName": "ZXP_GAMING",
+      "email": "huraira7580@gmail.com",
+      "passwordHash": "347633854bd52e9b51d072d4025072cb:8dadcc538f5ff14b85500b8cb44bdd9225baf0139adccfc267d43586a11bc96655a33c08b6d63c43d4fc59fa5d2797591d24ba1dce2cc5eeccab8f36aef5f3df",
+      "provider": "credentials",
+      "connectedProviders": [
+        "credentials"
+      ],
+      "avatarUrl": null,
+      "minecraftIgn": "ZXP_GAMING",
+      "discordUsername": "",
+      "bio": "Founder & Owner of Krypton Network.",
+      "bannerColor": "#00D2FF",
+      "role": "Owner",
+      "staffTitle": "Owner",
+      "createdAt": "2026-12-03T10:00:26.832Z"
+    },
+    {
+      "id": "usr-1796287411534-e6oj8",
+      "username": "krypton_qa",
+      "displayName": "krypton_qa",
+      "email": "qa@kryptonmc.fun",
+      "passwordHash": "1d186c02147737158cce932b48df92d4:52e8454cd6e5b2b4db7a65d58b48de26b4384d8e88f7d0c3dc4e95ef5c775108c5afed2857f80b5b104e8647b4ffc3fb88d9f4aac233f66c1b371e07d55d73cc",
+      "provider": "credentials",
+      "connectedProviders": [
+        "credentials"
+      ],
+      "avatarUrl": null,
+      "minecraftIgn": "Dream",
+      "discordUsername": "",
+      "bio": "Krypton Network community member.",
+      "bannerColor": "#00D2FF",
+      "role": "Member",
+      "createdAt": "2026-12-03T08:43:31.534Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "392e3cec540b56bfb908bdb4c22da1490e1aeb905ebbbe8bfeb686fe713ce7c2",
+      "userId": "usr-owner-1796292026832",
+      "createdAt": "2026-12-03T10:08:00.257Z",
+      "expiresAt": "2027-01-02T10:08:00.257Z"
+    }
+  ],
+  "modeVotes": {
+    "duels": 264,
+    "creative": 142,
+    "skyblock": 198,
+    "parkour-events": 176,
+    "pvp": 158
+  },
+  "broadcast": null,
+  "staffInvites": [],
+  "nextTicketNumber": 1043,
+  "nextAppNumber": 2401
+}
